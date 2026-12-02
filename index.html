@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tombola Niglo</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#060d24;
+color:white;
+padding-bottom:85px;
+}
+header{
+padding:22px 15px;
+text-align:center;
+background:#09152f;
+border-bottom:1px solid #d5a74a;
+}
+h1{
+margin:0;
+font-size:36px;
+color:#ffd36c;
+text-shadow:0 2px 15px #b98128;
+}
+.slogan{
+color:#e8c77d;
+font-size:14px;
+}
+main{
+max-width:900px;
+margin:auto;
+padding:16px;
+}
+.demo{
+text-align:center;
+background:#172642;
+border-radius:10px;
+padding:12px;
+font-size:13px;
+color:#f7d78d;
+}
+.hero{
+margin:24px 0;
+padding:30px 12px;
+text-align:center;
+border:3px solid #e8b749;
+border-radius:30px;
+background:radial-gradient(
+ellipse at center,#203d75,#080e26 75%
+);
+box-shadow:0 0 25px #a57934;
+}
+.mascotte{
+font-size:85px;
+}
+h2{
+color:#ffd36c;
+}
+.timer{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:8px;
+margin:20px 0;
+}
+.time{
+padding:12px 3px;
+background:#080e20;
+border:1px solid #d9ae59;
+border-radius:9px;
+}
+.time strong{
+display:block;
+font-size:30px;
+color:white;
+}
+.time small{
+font-size:10px;
+color:#e9c77d;
+}
+.lots{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:12px;
+}
+.lot{
+overflow:hidden;
+border:1px solid #92743b;
+border-radius:18px;
+background:#101d39;
+}
+.photo{
+display:flex;
+align-items:center;
+justify-content:center;
+height:140px;
+font-size:65px;
+background:radial-gradient(#294477,#0a142d);
+}
+.info{
+padding:14px;
+}
+.info h3{
+margin:0 0 10px;
+font-size:16px;
+}
+.prix{
+color:#ffd36c;
+font-size:24px;
+font-weight:bold;
+}
+button{
+width:100%;
+border:0;
+border-radius:12px;
+padding:13px 8px;
+margin-top:12px;
+background:linear-gradient(#ffe69a,#d39a2e);
+color:#211400;
+font-weight:bold;
+}
+button:disabled{
+opacity:.65;
+}
+.panel{
+margin-top:25px;
+padding:20px;
+border-radius:16px;
+border:1px solid #92743b;
+background:#101d39;
+}
+nav{
+position:fixed;
+bottom:0;
+left:0;
+right:0;
+display:flex;
+justify-content:space-around;
+background:#09152f;
+border-top:1px solid #d5a74a;
+padding:14px 5px;
+}
+nav a{
+color:#f5cf7a;
+text-decoration:none;
+text-align:center;
+font-size:12px;
+}
+nav span{
+display:block;
+font-size:23px;
+margin-bottom:5px;
+}
+footer{
+text-align:center;
+color:#a7b0c5;
+font-size:12px;
+padding:25px 0;
+}
+</style>
+</head>
+<body>
+
+<header id="accueil">
+<h1>🦔 Tombola Niglo</h1>
+<p class="slogan">
+Un ticket, une chance, un rêve !
+</p>
+</header>
+
+<main>
+
+<div class="demo">
+MODE DÉMONSTRATION — Aucun achat réel
+</div>
+
+<section class="hero">
+<div class="mascotte">🦔</div>
+<h2>Le prochain tirage</h2>
+<p>Découvrez notre univers !</p>
+
+<div class="timer">
+<div class="time">
+<strong id="jours">02</strong>
+<small>JOURS</small>
+</div>
+<div class="time">
+<strong id="heures">14</strong>
+<small>HEURES</small>
+</div>
+<div class="time">
+<strong id="minutes">35</strong>
+<small>MINUTES</small>
+</div>
+<div class="time">
+<strong id="secondes">48</strong>
+<small>SECONDES</small>
+</div>
+</div>
+
+<p>🏆 Tirage fictif de démonstration</p>
+</section>
+
+<section id="tombolas">
+<h2>🎁 Les lots à découvrir</h2>
+
+<div class="lots">
+
+<article class="lot">
+<div class="photo">📱</div>
+<div class="info">
+<h3>Smartphone</h3>
+<small>Exemple de lot</small>
+<p class="prix">2,00 €</p>
+<button disabled>Ticket fictif</button>
+</div>
+</article>
+
+<article class="lot">
+<div class="photo">🎮</div>
+<div class="info">
+<h3>Console de jeux</h3>
+<small>Exemple de lot</small>
+<p class="prix">3,00 €</p>
+<button disabled>Ticket fictif</button>
+</div>
+</article>
+
+<article class="lot">
+<div class="photo">📺</div>
+<div class="info">
+<h3>Télévision</h3>
+<small>Exemple de lot</small>
+<p class="prix">2,50 €</p>
+<button disabled>Ticket fictif</button>
+</div>
+</article>
+
+<article class="lot">
+<div class="photo">🚲</div>
+<div class="info">
+<h3>Vélo électrique</h3>
+<small>Exemple de lot</small>
+<p class="prix">5,00 €</p>
+<button disabled>Ticket fictif</button>
+</div>
+</article>
+
+</div>
+</section>
+
+<section class="panel" id="resultats">
+<h2>🏆 Résultats</h2>
+<p>Aucun tirage officiel pour le moment.</p>
+</section>
+
+<section class="panel" id="compte">
+<h2>👤 Mon espace</h2>
+<p>Les comptes utilisateurs seront
+disponibles dans une prochaine version.</p>
+</section>
+
+<footer>
+Tombola Niglo — V1.0<br>
+Prototype sans transaction réelle.
+</footer>
+
+</main>
+
+<nav>
+<a href="#accueil">
+<span>🏠</span>Accueil
+</a>
+<a href="#tombolas">
+<span>🎟️</span>Tombolas
+</a>
+<a href="#resultats">
+<span>🏆</span>Résultats
+</a>
+<a href="#compte">
+<span>👤</span>Mon compte
+</a>
+</nav>
+
+<script>
+const fin = Date.now() +
+(2*86400+14*3600+35*60+48)*1000;
+
+function actualiser(){
+const reste = Math.max(
+0,Math.floor((fin-Date.now())/1000)
+);
+const valeurs = {
+jours:Math.floor(reste/86400),
+heures:Math.floor(reste/3600)%24,
+minutes:Math.floor(reste/60)%60,
+secondes:reste%60
+};
+for(const id in valeurs){
+document.getElementById(id).textContent =
+String(valeurs[id]).padStart(2,"0");
+}
+}
+actualiser();
+setInterval(actualiser,1000);
+</script>
+
+</body>
+</html>
